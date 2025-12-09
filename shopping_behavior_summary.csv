@@ -1,0 +1,7 @@
+column,description
+Age,Age of the customer
+Gender,Gender of the customer
+Annual Income,Annual income level
+Spending Score,Score reflecting spending habits
+Shopping Frequency,How often the customer shops
+Preferred Channel,Primary shopping method (online/in-store)
